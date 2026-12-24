@@ -1,5 +1,7 @@
 # Cadastro de Clientes
 
+![Tela do projeto](docs/screenshot.svg)
+
 Sistema web simples para cadastrar e organizar clientes, feito como projeto de estudo e portfólio em HTML, CSS e JavaScript puro.
 
 **Demonstração:** https://josefirmino6637-bit.github.io/cadastro-clientes/
