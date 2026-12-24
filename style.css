@@ -1,0 +1,290 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #eef4fb;
+  color: #1a2b45;
+}
+
+.topo {
+  background: #14509e;
+  color: #ffffff;
+  text-align: center;
+  padding: 24px 16px;
+}
+
+.topo h1 {
+  margin: 0 0 6px;
+  font-size: 1.8rem;
+}
+
+.topo p {
+  margin: 0;
+  font-size: 0.95rem;
+  opacity: 0.9;
+}
+
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.painel {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cartao {
+  background: #ffffff;
+  border: 1px solid #c9dcf2;
+  border-top: 4px solid #14509e;
+  border-radius: 10px;
+  padding: 16px 8px;
+  text-align: center;
+}
+
+.numero {
+  display: block;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #14509e;
+}
+
+.rotulo {
+  font-size: 0.85rem;
+  color: #44607f;
+}
+
+.botao-grande {
+  display: block;
+  width: 100%;
+  padding: 18px;
+  margin-bottom: 16px;
+  font-size: 1.15rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: #14509e;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.botao-grande:hover,
+.botao-principal:hover {
+  background: #0f3f7d;
+}
+
+.bloco {
+  background: #ffffff;
+  border: 1px solid #c9dcf2;
+  border-radius: 10px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+.bloco h2 {
+  margin-top: 0;
+  color: #14509e;
+}
+
+label {
+  display: block;
+  margin: 14px 0 6px;
+  font-weight: bold;
+  font-size: 0.95rem;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  border: 1px solid #9db9d9;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1a2b45;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+button:focus {
+  outline: 3px solid #7fb0e6;
+  outline-offset: 1px;
+}
+
+.acoes-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.botao-principal {
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #ffffff;
+  background: #14509e;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botao-secundario {
+  padding: 14px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: #14509e;
+  background: #e3eefb;
+  border: 1px solid #14509e;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botao-secundario:hover {
+  background: #cfe2f7;
+}
+
+.botao-largo {
+  display: block;
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+.botao-largo:last-child {
+  margin-bottom: 0;
+}
+
+.filtros {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.contador {
+  color: #44607f;
+  font-size: 0.9rem;
+}
+
+.cliente {
+  border: 1px solid #c9dcf2;
+  border-left: 5px solid #14509e;
+  border-radius: 8px;
+  padding: 14px;
+  margin-bottom: 12px;
+}
+
+.cliente.inativo {
+  border-left-color: #8a97a8;
+  opacity: 0.75;
+}
+
+.cliente h3 {
+  margin: 0 0 6px;
+  font-size: 1.1rem;
+}
+
+.cliente p {
+  margin: 3px 0;
+  font-size: 0.95rem;
+}
+
+.selo {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+  vertical-align: middle;
+}
+
+.selo-ativo {
+  background: #d7e9fb;
+  color: #0f3f7d;
+}
+
+.selo-inativo {
+  background: #e2e6ec;
+  color: #4a5568;
+}
+
+.selo-tipo {
+  background: #eef4fb;
+  color: #14509e;
+  border: 1px solid #9db9d9;
+}
+
+.acoes-cliente {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.botao-pequeno {
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  color: #14509e;
+  background: #e3eefb;
+  border: 1px solid #14509e;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.botao-pequeno:hover {
+  background: #cfe2f7;
+}
+
+.botao-excluir {
+  color: #a11c1c;
+  background: #fdeaea;
+  border-color: #a11c1c;
+}
+
+.botao-excluir:hover {
+  background: #f8d2d2;
+}
+
+.mais-opcoes {
+  display: none;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.mais-opcoes.aberto {
+  display: grid;
+}
+
+.vazio {
+  text-align: center;
+  color: #44607f;
+  padding: 16px 0;
+}
+
+footer {
+  text-align: center;
+  color: #44607f;
+  font-size: 0.9rem;
+  padding: 8px 16px 28px;
+}
+
+@media (max-width: 560px) {
+  .painel {
+    grid-template-columns: 1fr;
+  }
+
+  .filtros,
+  .acoes-form {
+    grid-template-columns: 1fr;
+  }
+}

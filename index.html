@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cadastro de Clientes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <h1>Cadastro de Clientes</h1>
+    <p>Projeto de estudo e portfólio — dados fictícios salvos no navegador.</p>
+  </header>
+
+  <main>
+    <section class="painel" aria-label="Resumo dos clientes">
+      <div class="cartao">
+        <span class="numero" id="totalClientes">0</span>
+        <span class="rotulo">Total de clientes</span>
+      </div>
+      <div class="cartao">
+        <span class="numero" id="clientesAtivos">0</span>
+        <span class="rotulo">Clientes ativos</span>
+      </div>
+      <div class="cartao">
+        <span class="numero" id="novosMes">0</span>
+        <span class="rotulo">Novos neste mês</span>
+      </div>
+    </section>
+
+    <button type="button" class="botao-grande" id="btnAbrirCadastro">+ Cadastrar cliente</button>
+
+    <section class="bloco" id="blocoFormulario" hidden>
+      <h2 id="tituloFormulario">Novo cliente</h2>
+      <form id="formCliente">
+        <label for="nome">Nome completo *</label>
+        <input type="text" id="nome" name="nome" required autocomplete="name">
+
+        <label for="telefone">Telefone / WhatsApp *</label>
+        <input type="tel" id="telefone" name="telefone" required placeholder="(11) 90000-0000" autocomplete="tel">
+
+        <label for="email">E-mail</label>
+        <input type="email" id="email" name="email" placeholder="cliente@exemplo.com" autocomplete="email">
+
+        <label for="cidade">Cidade / Bairro</label>
+        <input type="text" id="cidade" name="cidade" placeholder="Ex.: Guarulhos - Centro">
+
+        <label for="tipo">Tipo de cliente</label>
+        <select id="tipo" name="tipo">
+          <option value="pessoa">Pessoa</option>
+          <option value="empresa">Empresa</option>
+        </select>
+
+        <label for="observacoes">Observações</label>
+        <textarea id="observacoes" name="observacoes" rows="3" placeholder="Alguma anotação sobre o cliente (opcional)"></textarea>
+
+        <div class="acoes-form">
+          <button type="submit" class="botao-principal" id="btnSalvar">Salvar cliente</button>
+          <button type="button" class="botao-secundario" id="btnCancelar">Cancelar</button>
+        </div>
+      </form>
+    </section>
+
+    <section class="bloco" aria-label="Buscar clientes">
+      <h2>Meus clientes</h2>
+
+      <label for="busca">Buscar por nome, telefone ou cidade</label>
+      <input type="search" id="busca" placeholder="Digite para buscar...">
+
+      <div class="filtros">
+        <div>
+          <label for="filtroTipo">Tipo</label>
+          <select id="filtroTipo">
+            <option value="">Todos</option>
+            <option value="pessoa">Pessoa</option>
+            <option value="empresa">Empresa</option>
+          </select>
+        </div>
+        <div>
+          <label for="filtroStatus">Status</label>
+          <select id="filtroStatus">
+            <option value="">Todos</option>
+            <option value="ativo">Ativo</option>
+            <option value="inativo">Inativo</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="contador" id="contador" aria-live="polite"></p>
+      <div id="listaClientes"></div>
+      <p class="vazio" id="mensagemVazia" hidden>Nenhum cliente encontrado. Cadastre um cliente ou ajuste a busca.</p>
+    </section>
+
+    <section class="bloco" aria-label="Outras ações">
+      <button type="button" class="botao-secundario botao-largo" id="btnExportar">📥 Exportar planilha (CSV)</button>
+      <button type="button" class="botao-secundario botao-largo" id="btnRestaurar">Restaurar dados de exemplo</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>Feito por José Firmino — projeto de estudo em HTML, CSS e JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
